@@ -65,8 +65,8 @@
 3. Java: 
 Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta 
 4. C#:
-5. Shell:
-6. Go:
+5. Go:
+6. Rust:
 
 * Front end
   - Checkout & Payments - https://github.com/stripe/stripe-demo-connect-roastery-saas-platform
