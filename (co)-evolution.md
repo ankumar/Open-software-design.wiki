@@ -60,7 +60,7 @@
 10 Ruby
  
 * SDK's, Libraries & Frameworks:
-1. JavaScript/TypeScript/CSS:
+1. JavaScript/TypeScript:
 2. Python:
 3. Java: 
 Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta 
