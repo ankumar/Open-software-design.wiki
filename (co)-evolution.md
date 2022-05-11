@@ -41,7 +41,7 @@
 13 Objective-C
 14 Shell
 14 Scala
-16 [Go](https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-environment/fulltext)
+16 Go - https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-environment/fulltext
 17 PowerShell
 18 Kotlin
 19 Rust
