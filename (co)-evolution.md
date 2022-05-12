@@ -101,8 +101,9 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 
 * RFC - DevOps Process Universal Developer/Engineer access
 
-* RFC - Open Source Queueing & Databases
+* RFC - Queueing & Databases
 [DB-Engines Ranking](https://db-engines.com/en/ranking)
+[Database Tech Talks](https://db.cs.cmu.edu/seminar2020/)
 1. Kafka
 2. Redis
 3. Cassandra
