@@ -1,26 +1,3 @@
-# Architecture Decision Records (ADRs)
-
-1. Model-Based Development
-
-> It seems unlikely that using COTS for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
-> Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
-
-  - **Domain-Driven Design** - [Collaborative Modelling](https://github.com/ddd-crew/free-ddd-learning-resources#collaborative-modelling)
-  - **“4+1”** - [The “4+1” View Model of Software Architecture](https://www.cs.ubc.ca/~gregor/teaching/papers/4+1view-architecture.pdf)
-
-[2. Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
-  - **Radars** - [Upmo](https://upmo.com/dev/radar/) | [Wayfair](https://storage.googleapis.com/wf-techradar-prod/index.html) | [Zalando](https://opensource.zalando.com/tech-radar/) | [CNCF](https://radar.cncf.io/)
-  - **Next** - https://octo.github.com/
-
-[3. Process - Decision Records](https://upmo.com/dev/decisions/)
-  - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
-    - Modeling & Communicating using C4 Model - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
-  - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
-    - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
- 
-  - **Software Bill Of Materials(SBOM)** - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
-    - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
-
 ## 1. RFC - Languages, SDK's, Libraries & Frameworks
 
 > I'm rooting for .NET 6 as it maybe our best shot at enabling a large part of the developer community to experience the benefits of application portability and open platforms. --https://twitter.com/kelseyhightower/status/1427686393099128833
@@ -129,3 +106,26 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 1 .NET
 
 https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
+
+## Architecture Decision Records (ADRs)
+
+1. Model-Based Development
+
+> It seems unlikely that using COTS for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
+> Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
+
+  - **Domain-Driven Design** - [Collaborative Modelling](https://github.com/ddd-crew/free-ddd-learning-resources#collaborative-modelling)
+  - **“4+1”** - [The “4+1” View Model of Software Architecture](https://www.cs.ubc.ca/~gregor/teaching/papers/4+1view-architecture.pdf)
+
+[2. Visualizing technology choices - Tech Radar](https://github.com/backstage/backstage/tree/master/plugins/tech-radar)
+  - **Radars** - [Upmo](https://upmo.com/dev/radar/) | [Wayfair](https://storage.googleapis.com/wf-techradar-prod/index.html) | [Zalando](https://opensource.zalando.com/tech-radar/) | [CNCF](https://radar.cncf.io/)
+  - **Next** - https://octo.github.com/
+
+[3. Process - Decision Records](https://upmo.com/dev/decisions/)
+  - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
+    - Modeling & Communicating using C4 Model - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
+  - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
+    - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
+ 
+  - **Software Bill Of Materials(SBOM)** - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
+    - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
