@@ -82,12 +82,6 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 [DB-Engines Ranking](https://db-engines.com/en/ranking)
 [Database Tech Talks](https://db.cs.cmu.edu/seminar2020/)
 
-:heart: https://backstage.io/ Developer Templates, **Mapping to Context specific:**
-1. Application Development - Build an ecosystem, not a wilderness
-2. Software Templates - Standards can set you free
-3. Tech Docs - Easy to Write, Maintain, Find & Use
-4. Infrastructure - Manage your services, not clusters
-
 ## 3. RFC - Observability
 
 “Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs”. Kalman, 1960. Source: https://twitter.com/adrianco
