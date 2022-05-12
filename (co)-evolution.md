@@ -1,3 +1,6 @@
+
+![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
+
 ## 1. RFC - Languages, SDK's, Libraries & Frameworks
 
 > I'm rooting for .NET 6 as it maybe our best shot at enabling a large part of the developer community to experience the benefits of application portability and open platforms. --https://twitter.com/kelseyhightower/status/1427686393099128833
