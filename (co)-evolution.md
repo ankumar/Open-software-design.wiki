@@ -81,11 +81,6 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 * RFC - Queueing & Databases
 [DB-Engines Ranking](https://db-engines.com/en/ranking)
 [Database Tech Talks](https://db.cs.cmu.edu/seminar2020/)
-1. Kafka
-2. Redis
-3. Cassandra
-4. PostgreSQL
-5. Time Series
 
 :heart: https://backstage.io/ Developer Templates, **Mapping to Context specific:**
 1. Application Development - Build an ecosystem, not a wilderness
