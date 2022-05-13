@@ -1,5 +1,3 @@
-# Architecture Decision Records (ADRs)
-
 ![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
 
 ## 1. RFC - Languages, SDK's, Libraries & Frameworks
