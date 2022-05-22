@@ -1,5 +1,3 @@
-![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
-
 ## 1. Languages, SDK's, Libraries & Frameworks
 
 * [The RedMonk Programming Language Rankings: January 2021](https://redmonk.com/sogrady/2021/03/01/language-rankings-1-21/)
@@ -80,6 +78,8 @@ https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
 [Scaling Engineering Teams via RFCs: Writing Things Down](https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/)
 
 1. Model-Based Development
+
+![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
 
 > It seems unlikely that using COTS for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
 > Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
