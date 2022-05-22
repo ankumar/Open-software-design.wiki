@@ -1,7 +1,5 @@
 ![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
 
-[Scaling Engineering Teams via RFCs: Writing Things Down](https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/)
-
 ## 1. RFC - Languages, SDK's, Libraries & Frameworks
 
 * [The RedMonk Programming Language Rankings: January 2021](https://redmonk.com/sogrady/2021/03/01/language-rankings-1-21/)
@@ -78,6 +76,8 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
 
 --
+
+[Scaling Engineering Teams via RFCs: Writing Things Down](https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/)
 
 1. Model-Based Development
 
