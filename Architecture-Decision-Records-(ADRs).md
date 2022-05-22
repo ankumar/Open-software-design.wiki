@@ -1,6 +1,6 @@
 ![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
 
-## 1. RFC - Languages, SDK's, Libraries & Frameworks
+## 1. Languages, SDK's, Libraries & Frameworks
 
 * [The RedMonk Programming Language Rankings: January 2021](https://redmonk.com/sogrady/2021/03/01/language-rankings-1-21/)
 1 JavaScript
@@ -47,7 +47,7 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-environment/fulltext
 6. Rust:
 
-## 2. RFC - Infrastructure/Platform
+## 2. Infrastructure/Platform
 
 [![Imagine this for an Enterprise's Cloud Infra:](https://github.com/ankumar/architecture/blob/main/images/Open%20Infrastructure%20Map.png)](https://openinframap.org/#8.78/37.7325/-121.3816)
 
