@@ -98,7 +98,7 @@ https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
   - **Next** - https://octo.github.com/
   
   - **Tech Stack** - [Shopify Tech Stack](https://stackshare.io/shopify/shopify)
-    - **Lists** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
+    - **List** - [Founders Checklist / Startup Stack](https://www.notion.so/Founders-Checklist-Startup-Stack-f24d0601ffc04abfb6b5faf86098371c) / [AfterShip Ltd. - List of SaaS that we are using](https://github.com/AfterShip/SaaS) ...
  
   - **Software Bill Of Materials(SBOM)** - https://chainguard.dev/posts/2021-10-07-introducing-chainguard
     - https://security.googleblog.com/2021/10/introducing-secure-open-source-pilot.html
