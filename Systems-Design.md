@@ -1,4 +1,7 @@
-## 1. Languages, SDK's, Libraries & Frameworks
+## 1. Domain
+
+
+## 2. Languages, SDK's, Libraries & Frameworks
 
 * [The RedMonk Programming Language Rankings: January 2021](https://redmonk.com/sogrady/2021/03/01/language-rankings-1-21/)
 1 JavaScript
@@ -45,7 +48,7 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-environment/fulltext
 6. Rust:
 
-## 2. Platforms & Infrastructure
+## 3. Platforms & Infrastructure
 
 [![Imagine this for an Enterprise's Cloud Infra:](https://github.com/ankumar/architecture/blob/main/images/Open%20Infrastructure%20Map.png)](https://openinframap.org/#8.78/37.7325/-121.3816)
 
@@ -60,7 +63,7 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 [Database of Databases](https://dbdb.io/) | 
 [Database Tech Talks](https://db.cs.cmu.edu/seminar2020/)
 
-## 3. Observability
+## 4. Observability
 
 “Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs”. Kalman, 1960. Source: https://twitter.com/adrianco
 
