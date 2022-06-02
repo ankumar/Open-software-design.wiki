@@ -9,7 +9,7 @@
 
 > The Most Important Criteria for Choosing a Programming Language
 >
-> Use a Language Your Company Can Support 
+> **Use a Language Your Company Can Support** 
 > 
 > -- https://sookocheff.com/post/engineering-management/the-most-important-criteria-for-choosing-a-programming-language/
 
