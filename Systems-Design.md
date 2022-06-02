@@ -8,7 +8,9 @@
 ## 2. Languages, SDK's, Libraries & Frameworks
 
 > The Most Important Criteria for Choosing a Programming Language
+>
 > Use a Language Your Company Can Support 
+> 
 > -- https://sookocheff.com/post/engineering-management/the-most-important-criteria-for-choosing-a-programming-language/
 
 * [The RedMonk Programming Language Rankings: January 2021](https://redmonk.com/sogrady/2021/03/01/language-rankings-1-21/)
