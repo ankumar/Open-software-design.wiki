@@ -1,13 +1,14 @@
-[Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html)
-
-[Scaling Engineering Teams via RFCs: Writing Things Down](https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/)
-
 1. Model-Based Development
   - **Domain-Driven Design** - [Collaborative Modelling](https://github.com/ddd-crew/free-ddd-learning-resources#collaborative-modelling)
   - **C4** - [Diagrams as code](https://static.architectis.je/sddconf2022-diagrams-as-code-2.pdf)
   - **“4+1”** - [The “4+1” View Model of Software Architecture](https://www.cs.ubc.ca/~gregor/teaching/papers/4+1view-architecture.pdf)
 
 2. Process - Decision Records
+
+[Scaling the Practice of Architecture, Conversationally](https://martinfowler.com/articles/scaling-architecture-conversationally.html)
+
+[Scaling Engineering Teams via RFCs: Writing Things Down](https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/)
+
   - https://upmo.com/dev/decisions/
   
   - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
