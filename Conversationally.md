@@ -13,7 +13,7 @@
 
   - https://upmo.com/dev/decisions/
   
-  - **Architecture** - [Architecture Kata](https://github.com/team7katas/sysopsquad)
+  - [Architecture Kata](https://github.com/team7katas/sysopsquad)
     - Modeling & Communicating using C4 Model - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
 
   - **Radars** - [Upmo](https://upmo.com/dev/radar/) | [Wayfair](https://storage.googleapis.com/wf-techradar-prod/index.html) | [Zalando](https://opensource.zalando.com/tech-radar/) | [CNCF](https://radar.cncf.io/)
