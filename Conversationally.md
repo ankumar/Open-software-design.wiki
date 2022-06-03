@@ -10,11 +10,11 @@
 [Scaling Engineering Teams via RFCs: Writing Things Down](https://blog.pragmaticengineer.com/scaling-engineering-teams-via-writing-things-down-rfcs/)
 
 3. Tooling & Examples
-
-  - https://upmo.com/dev/decisions/
   
   - [Architecture Kata](https://github.com/team7katas/sysopsquad)
     - Modeling & Communicating using C4 Model - [UK GOV, Her Majesty's Prisons & Probation Service (HMPPS)](https://github.com/ministryofjustice/hmpps-architecture-as-code)
+
+  - https://upmo.com/dev/decisions/
 
   - **Radars** - [Upmo](https://upmo.com/dev/radar/) | [Wayfair](https://storage.googleapis.com/wf-techradar-prod/index.html) | [Zalando](https://opensource.zalando.com/tech-radar/) | [CNCF](https://radar.cncf.io/)
     - Open Source for Tech Radar: https://github.com/backstage/backstage/tree/master/plugins/tech-radar
