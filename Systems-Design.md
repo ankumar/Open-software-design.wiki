@@ -1,6 +1,6 @@
 ## Choose Boring Technology
 
-https://www.wave.com/en/blog/simple-architecture/
+https://danluu.com/simple-architectures/
 
 ## 1. Core Domain
 
