@@ -1,4 +1,4 @@
-## Simplify
+## Boring
 
 https://danluu.com/simple-architectures/
 
