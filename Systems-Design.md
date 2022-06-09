@@ -1,7 +1,3 @@
-## Boring
-
-https://danluu.com/simple-architectures/
-
 ## 1. Core Domain
 
 > It seems unlikely that using COTS for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
