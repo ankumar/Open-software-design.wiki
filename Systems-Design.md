@@ -82,6 +82,4 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 
 * Observability Framework - https://opentelemetry.io/
 
-1 .NET
-
-https://www.softwarepark.cc/blog/2021/1/29/tracing-io-in-net-core
+* eBPF - 
