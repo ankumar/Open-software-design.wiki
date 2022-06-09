@@ -1,4 +1,4 @@
-## Choose Boring Technology
+## Simplify
 
 https://danluu.com/simple-architectures/
 
