@@ -1,9 +1,15 @@
+## Choose Boring Technology
+
+https://www.wave.com/en/blog/simple-architecture/
+
 ## 1. Core Domain
 
 ![Lock-in](https://user-images.githubusercontent.com/658791/168171548-95a5d436-ec8d-4b96-9a06-4da7070219a1.jpeg)
 
 > It seems unlikely that using COTS for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
 > Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
+
+
 
 ## 2. Languages, SDK's, Libraries & Frameworks
 
