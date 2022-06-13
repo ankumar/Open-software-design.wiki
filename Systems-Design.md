@@ -45,7 +45,6 @@
 9 Shell
 10 Ruby
  
-* SDK's, Libraries & Frameworks:
 1. JavaScript/TypeScript:
 2. Python:
 3. Java: 
