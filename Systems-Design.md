@@ -79,6 +79,6 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 
 ### OpenTelemetry - Languages, SDK's, Libraries & Frameworks
 
-* Observability Framework - https://opentelemetry.io/
+* https://opentelemetry.io/
 
-* eBPF - 
+* eBPF
