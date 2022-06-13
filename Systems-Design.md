@@ -77,8 +77,6 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 
 [Observability — A 3-Year Retrospective](https://thenewstack.io/observability-a-3-year-retrospective/)
 
-### OpenTelemetry - Languages, SDK's, Libraries & Frameworks
-
 * https://opentelemetry.io/
 
 * eBPF
