@@ -7,6 +7,8 @@ Keeping it simple
 
 ## 1. Core Domain
 
+![Stop focusing on not important things!](https://user-images.githubusercontent.com/658791/175208614-313b18e7-09ca-4ca6-93c8-68705aad613f.jpeg)
+
 > It seems unlikely that using COTS (commercial off-the-shelf software packages) for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
 > Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
 
