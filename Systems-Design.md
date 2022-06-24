@@ -1,6 +1,3 @@
-**Products:** Boring + Novel (co) evolution & ecosystems
-**+ Developer experience:** [Open-ended], [Opinionated, Prescriptive, Paved etc.]
-
 Keeping it simple
 - https://danluu.com/simple-architectures/
 - ...
