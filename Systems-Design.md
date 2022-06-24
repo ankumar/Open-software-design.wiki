@@ -12,7 +12,9 @@ Keeping it simple
 > It seems unlikely that using COTS (commercial off-the-shelf software packages) for your core domain (your competitive advantage) makes any sense. That's something you need to be build. Don't be scared to write software. You can do it!
 > Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
 
-![image](https://user-images.githubusercontent.com/658791/175649203-3343fb76-f3e3-47d8-ad40-8094b737d01f.png)
+Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
+- https://github.com/TeamTopologies/Independent-Service-Heuristics
+- https://www.susannekaiser.net/
 
 ## 2. Languages, SDK's, Libraries & Frameworks
 
