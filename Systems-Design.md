@@ -13,7 +13,7 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
 - https://speakerdeck.com/matthewskelton/independent-service-heuristics-a-rapid-business-friendly-approach-to-flow-oriented-boundaries-ddd-eu-matthew-skelton-and-nick-tune
 - https://www.susannekaiser.net/
 
-## Model-Code Bridge
+## 2. Model-Code Bridge
 
 - Real World Schemas:
   - [GraphQL schemas - FedEx, GitHub, Shopify, Twilio](https://github.com/steprz/stepzen-schemas)
