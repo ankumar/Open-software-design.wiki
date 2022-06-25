@@ -2,7 +2,7 @@ Keeping it simple
 - https://danluu.com/simple-architectures/
 - ...
 
-## 1. Domain - Business Differentiation: focusing on important things!
+## 1. Domain - Business Differentiation, focusing on important things!
 
 ![Stop focusing on not important things!](https://user-images.githubusercontent.com/658791/175208614-313b18e7-09ca-4ca6-93c8-68705aad613f.jpeg)
 
