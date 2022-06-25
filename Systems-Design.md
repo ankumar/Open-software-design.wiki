@@ -1,5 +1,6 @@
 Keeping it simple
 - https://danluu.com/simple-architectures/
+- Business Differentiation: focusing on important things!
 - ...
 
 ## 1. Domain
