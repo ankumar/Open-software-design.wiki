@@ -2,7 +2,7 @@ Keeping it simple
 - https://danluu.com/simple-architectures/
 - ...
 
-## 1. Core Domain
+## 1. Domain
 
 ![Stop focusing on not important things!](https://user-images.githubusercontent.com/658791/175208614-313b18e7-09ca-4ca6-93c8-68705aad613f.jpeg)
 
