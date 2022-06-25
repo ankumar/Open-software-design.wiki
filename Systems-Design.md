@@ -10,7 +10,7 @@ Keeping it simple
 > Just build it! -- https://twitter.com/crichardson/status/1422967303885389824
 
 Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
-- https://github.com/TeamTopologies/Independent-Service-Heuristics
+- https://speakerdeck.com/matthewskelton/independent-service-heuristics-a-rapid-business-friendly-approach-to-flow-oriented-boundaries-ddd-eu-matthew-skelton-and-nick-tune
 - https://www.susannekaiser.net/
 
 ## 2. Languages, SDK's, Libraries & Frameworks
