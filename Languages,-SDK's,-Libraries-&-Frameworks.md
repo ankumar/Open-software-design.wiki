@@ -1,0 +1,49 @@
+> The Most Important Criteria for Choosing a Programming Language
+>
+> **Use a Language Your Company Can Support** 
+> 
+> -- https://sookocheff.com/post/engineering-management/the-most-important-criteria-for-choosing-a-programming-language/
+
+* [The RedMonk Programming Language Rankings: January 2021](https://redmonk.com/sogrady/2021/03/01/language-rankings-1-21/)
+1 JavaScript
+2 Python
+3 Java
+4 PHP
+5 C#
+5 C++
+5 CSS
+8 TypeScript
+9 Ruby
+10 C
+11 Swift
+12 R
+13 Objective-C
+14 Shell
+14 Scala
+16 Go
+17 PowerShell
+18 Kotlin
+19 Rust
+19 Perl
+
+* https://octoverse.github.com/ 
+1 JavaScript
+2 Python
+3 Java
+4 TypeScript
+5 C#
+6 PHP
+7 C++
+8 C
+9 Shell
+10 Ruby
+ 
+1. JavaScript/TypeScript:
+2. Python:
+3. Java: 
+Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta 
+4. C#: 
+> I'm rooting for .NET 6 as it maybe our best shot at enabling a large part of the developer community to experience the benefits of application portability and open platforms. --https://twitter.com/kelseyhightower/status/1427686393099128833
+5. Go:
+https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-environment/fulltext
+6. Rust:
