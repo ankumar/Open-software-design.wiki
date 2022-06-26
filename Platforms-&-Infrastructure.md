@@ -1,4 +1,4 @@
-[Stevey's Google Platforms Rant](https://gist.github.com/chitchcock/1281611)
+[Stevey's Google Platforms Rant](https://gist.github.com/chitchcock/1281611). I’ve read many times since and I love it - it applies to so many company’s tech stacks going through hyper-growth mode. To quote Steve Yegge:  "A product is useless without a platform, or more precisely and accurately, a platform-less product will always be replaced by an equivalent platform-ized product.” 
 
 * RFC - Domain Registrar vendors and policies
 
