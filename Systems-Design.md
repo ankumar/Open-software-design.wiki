@@ -15,6 +15,8 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
 
 ## 2. Bridging - Model & Code 
 
+- Code Repository:
+
 - Real World Schemas:
   - [GraphQL schemas - FedEx, GitHub, Shopify, Twilio](https://github.com/steprz/stepzen-schemas)
   - [GraphQL schema - commercetools](https://github.com/commercetools/commercetools-api-reference/blob/main/api-specs/graphql/schema.sdl)
@@ -22,7 +24,5 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
   - [Collection of high quality JSON Schemas for popular APIs like Stripe, Shopify, and more](https://github.com/Stedi/registry) / https://www.stedi.com/registry/json-schemas
   - [Database schemas - Jira, GitLab, Sonarqube](https://github.com/prisma/database-schema-examples)
   - [Internal Tools - A simple message board for your organization or project](https://github.com/planetscale/beam/blob/main/prisma/schema.prisma)
-
-- Code Repository:
 
 - Infrastructure Isolation:
