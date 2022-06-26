@@ -12,6 +12,7 @@ Keeping it simple
 Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/DDD_Reference_2015-03.pdf
 - https://speakerdeck.com/matthewskelton/independent-service-heuristics-a-rapid-business-friendly-approach-to-flow-oriented-boundaries-ddd-eu-matthew-skelton-and-nick-tune
 - https://www.susannekaiser.net/
+- https://blog.pragmaticengineer.com/rfcs-and-design-docs/
 
 ## 2. Bridging - Model & Code 
 
