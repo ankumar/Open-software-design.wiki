@@ -1,9 +1,5 @@
 [Stevey's Google Platforms Rant](https://gist.github.com/chitchcock/1281611). I’ve read many times since and I love it - it applies to so many company’s tech stacks going through hyper-growth mode. To quote Steve Yegge:  "A product is useless without a platform, or more precisely and accurately, a platform-less product will always be replaced by an equivalent platform-ized product.” 
 
-* RFC - Domain Registrar vendors and policies
-
-* RFC - DNS Zone management vendors and policies
-
 * RFC - DevOps Process Universal Developer/Engineer access
 
 * RFC - Queueing & Databases
@@ -11,6 +7,10 @@
 [DB-Engines Ranking](https://db-engines.com/en/ranking) | 
 [Database of Databases](https://dbdb.io/) | 
 [Database Tech Talks](https://db.cs.cmu.edu/seminar2020/)
+
+* RFC - Domain Registrar vendors and policies
+
+* RFC - DNS Zone management vendors and policies
 
 [![Imagine this for an Enterprise's Cloud Infra:](https://github.com/ankumar/architecture/blob/main/images/Open%20Infrastructure%20Map.png)](https://openinframap.org/#8.78/37.7325/-121.3816)
 
