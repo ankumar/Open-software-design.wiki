@@ -1,7 +1,4 @@
-**Products:** Boring + Novel (co) evolution & ecosystems
-**+ Developer experience:** [Open-ended], [Opinionated, Prescriptive, Paved etc.]
-
-[![Imagine this for an Enterprise's Cloud Infra:](https://github.com/ankumar/architecture/blob/main/images/Open%20Infrastructure%20Map.png)](https://openinframap.org/#8.78/37.7325/-121.3816)
+[Stevey's Google Platforms Rant](https://gist.github.com/chitchcock/1281611)
 
 * RFC - Domain Registrar vendors and policies
 
@@ -14,6 +11,11 @@
 [DB-Engines Ranking](https://db-engines.com/en/ranking) | 
 [Database of Databases](https://dbdb.io/) | 
 [Database Tech Talks](https://db.cs.cmu.edu/seminar2020/)
+
+[![Imagine this for an Enterprise's Cloud Infra:](https://github.com/ankumar/architecture/blob/main/images/Open%20Infrastructure%20Map.png)](https://openinframap.org/#8.78/37.7325/-121.3816)
+
+**Products:** Boring + Novel (co) evolution & ecosystems
+**+ Developer experience:** [Open-ended], [Opinionated, Prescriptive, Paved etc.]
 
 > The ideal state of visual application logic.
 > * What if complex application logic were easier to understand? What if undesirable states and transitions were made impossible, and entire classes of bugs eliminated? And what if it could be visualized, and even visually edited?
