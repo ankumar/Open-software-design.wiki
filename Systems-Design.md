@@ -17,6 +17,8 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
 
 - https://www.susannekaiser.net/
 
+![image](https://user-images.githubusercontent.com/658791/177015656-d12e605c-e24c-4e34-9163-c4f1d8ad5f77.png)
+
 - https://blog.pragmaticengineer.com/rfcs-and-design-docs/
 
 ## 2. Bridging - Model & Code 
