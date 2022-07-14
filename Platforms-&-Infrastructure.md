@@ -30,9 +30,7 @@
 > https://aws.amazon.com/blogs/aws/new-aws-step-functions-workflow-studio-a-low-code-visual-tool-for-building-state-machines/
 
 
-Nouns& Verbs:
-
-
+Nouns & Verbs:
 
 > Noun & Verb enables describing a system as a set of
 > * nouns (database tables) &
@@ -44,4 +42,6 @@ Nouns& Verbs:
 The product delivers a code-base that can be both created
 and managed over time with a best-in-class developer experience. 
 >
-- [Noun & Verb](https://nounandverb.io/)
+> - [Noun & Verb](https://nounandverb.io/)
+
+Kubernetes: https://twitter.com/bgrant0607/status/1406998402768859137
