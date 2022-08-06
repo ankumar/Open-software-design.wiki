@@ -10,6 +10,8 @@
 >
 > https://www.stedi.com/blog/excerpts-from-the-annual-letter
 
-Lock-in isn't just a function of the platform you use, but also of your application design. Expressing major design decisions using patterns significantly reduces https://www.enterpriseintegrationpatterns.com/ramblings/loanbroker_gcp_workflows.html 
+>Lock-in isn't just a function of the platform you use, but also of your application design. Expressing major design decisions using patterns significantly reduces 
+>
+> https://www.enterpriseintegrationpatterns.com/ramblings/loanbroker_gcp_workflows.html 
 
 - https://speakerdeck.com/indualagarsamy/design-for-humans-how-to-make-better-modernization-decisions?slide=58
