@@ -18,6 +18,6 @@ This new long version of my 1983 paper suggests the goals you might have for you
 14. Software should be designed for ease of reading, not ease of writing.
 15. The increments of software development should be abstractions, not features.
 
-In defense of simple architectures: https://danluu.com/simple-architectures/
+In defense of **simple architectures**: https://danluu.com/simple-architectures/
 
 
