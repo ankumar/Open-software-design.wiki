@@ -1,8 +1,4 @@
-Keeping it simple
-- https://danluu.com/simple-architectures/
-- ...
-
-## 1. Domain - Business Differentiation, focusing on important things!
+## 1. Domain - Business, Differentiation, focusing on important things!
 
 ![Stop focusing on not important things!](https://user-images.githubusercontent.com/658791/175208614-313b18e7-09ca-4ca6-93c8-68705aad613f.jpeg)
 
@@ -22,6 +18,10 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
 - https://blog.pragmaticengineer.com/rfcs-and-design-docs/
 
 ## 2. Bridging - Model & Code 
+
+Keeping it simple
+- https://danluu.com/simple-architectures/
+- ...
 
 <img width="963" alt="Anticorruption Layer" src="https://user-images.githubusercontent.com/658791/183304384-bacb4659-67e6-46a8-a43f-3eb99475911f.png">
 
