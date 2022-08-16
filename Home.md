@@ -1,5 +1,9 @@
 Welcome to the Open-software-design wiki!
 
+This new long version of my 1983 paper suggests the goals you might have for your system -- Simple, Timely, Efficient, Adaptable, Dependable, Yummy (STEADY) -- and techniques for achieving them -- Approximate, Incremental, Divide & Conquer (AID). It also gives some principles for system design that are more than just hints, and many examples of how to apply the ideas.
+
+https://arxiv.org/abs/2011.02455
+
 [A Philosophy of Software Design | John Ousterhout | Talks at Google](https://www.youtube.com/watch?v=bmSAYlu0NcY)
 
 1. Complexity is incremental: you have to sweat the small stuff.
@@ -17,5 +21,7 @@ Welcome to the Open-software-design wiki!
 13. Comments should describe things that are not obvious from the code.
 14. Software should be designed for ease of reading, not ease of writing.
 15. The increments of software development should be abstractions, not features.
+
+Keeping it simple: https://danluu.com/simple-architectures/
 
 
