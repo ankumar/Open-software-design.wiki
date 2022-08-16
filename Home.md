@@ -22,6 +22,6 @@ https://arxiv.org/abs/2011.02455
 14. Software should be designed for ease of reading, not ease of writing.
 15. The increments of software development should be abstractions, not features.
 
-Keeping it simple: https://danluu.com/simple-architectures/
+In defense of simple architectures: https://danluu.com/simple-architectures/
 
 
