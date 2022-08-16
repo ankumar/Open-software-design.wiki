@@ -19,10 +19,6 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
 
 ## 2. Bridging - Model & Code 
 
-Keeping it simple
-- https://danluu.com/simple-architectures/
-- ...
-
 <img width="963" alt="Anticorruption Layer" src="https://user-images.githubusercontent.com/658791/183304384-bacb4659-67e6-46a8-a43f-3eb99475911f.png">
 
 - Real World Schemas:
