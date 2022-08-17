@@ -6,7 +6,7 @@
 [Prisma's Data Guide](https://github.com/prisma/dataguide) | 
 [DB-Engines Ranking](https://db-engines.com/en/ranking) | 
 [Database of Databases](https://dbdb.io/) | 
-[Database Tech Talks](https://db.cs.cmu.edu/seminar2020/)
+[Database Tech Talks](https://db.cs.cmu.edu/seminar2020/) | [From RDBMS to NoSQL at Enterprise Scale](https://www.youtube.com/watch?v=7jG3upDK4rY)
 
 * RFC - Domain Registrar vendors and policies
 
