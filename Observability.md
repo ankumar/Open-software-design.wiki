@@ -9,3 +9,5 @@
 
 * eBPF
 > "Love the vision of achieving a runtime picture of software systems with zero instrumentation" https://twitter.com/beyang/status/1551717533647978496
+
+https://www.parca.dev/docs/parca-agent-design
