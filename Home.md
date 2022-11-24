@@ -20,4 +20,6 @@
 
 - In defense of **simple architectures**: https://danluu.com/simple-architectures/
 
+- Open Software Design: https://opensoftwaredesign.com/upmo/
+
 
