@@ -20,6 +20,7 @@
 
 - In defense of **simple architectures**: https://danluu.com/simple-architectures/
 
+Templates:
 - Open Software Design: https://opensoftwaredesign.com
 
 
