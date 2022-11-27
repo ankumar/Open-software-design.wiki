@@ -1,3 +1,5 @@
+- This new long version of 1983 paper suggests the goals you might have for your system -- Simple, Timely, Efficient, Adaptable, Dependable, Yummy (STEADY) -- and techniques for achieving them -- Approximate, Incremental, Divide & Conquer (AID). It also gives some principles for system design that are more than just hints, and many examples of how to apply the ideas. -- https://arxiv.org/abs/2011.02455
+
 ## 1. Domain - Business, Differentiation, focusing on important things!
 
 ![Stop focusing on not important things!](https://user-images.githubusercontent.com/658791/175208614-313b18e7-09ca-4ca6-93c8-68705aad613f.jpeg)
@@ -34,4 +36,6 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
   
   - [Internal Tools - A simple message board for your organization or project](https://github.com/planetscale/beam/blob/main/prisma/schema.prisma)
 
+--
+- Open Software Design: https://opensoftwaredesign.com
 
