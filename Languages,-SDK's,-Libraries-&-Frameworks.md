@@ -1,3 +1,5 @@
+- In defense of simple architectures: https://danluu.com/simple-architectures/
+
 > The Most Important Criteria for Choosing a Programming Language
 >
 > **Use a Language Your Company Can Support** 
