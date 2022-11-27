@@ -15,3 +15,5 @@
 13. Comments should describe things that are not obvious from the code.
 14. Software should be designed for ease of reading, not ease of writing.
 15. The increments of software development should be abstractions, not features.
+
+- Open Software Design: https://opensoftwaredesign.com
