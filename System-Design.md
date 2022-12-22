@@ -39,3 +39,16 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
 --
 - Open Software Design: https://opensoftwaredesign.com
 
+> "So how do we architect mechanistic systems that fit elegantly into the organic substrate of our imperfect world?"
+
+https://medium.com/@kris-nova/organic-and-mechanistic-systems-e576ac470845
+
+> Modern #softwarearchitecture is explicitly as much about time as it is about the state of the system:
+> 
+> “this lib will become a separate service when the load exceeds that threshold”
+> “this CRUD module will be refactored into an Hexagonal Architecture when it grows more complex”
+> “we’ll replace this SaaS service by an in-house one when our needs get more sophisticated”
+> “we’ll split this Bounded Context into two when the corresponding team has grown beyond 9 members”
+> Modern #softwarearchitecture is explicitly about time, it’s dynamic. It’s about evolution, options or irreversible decisions.
+> 
+> It’s no more about detailed target architecture diagrams!
