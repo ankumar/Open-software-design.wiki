@@ -45,7 +45,7 @@ Domain-Driven Design: https://www.domainlanguage.com/wp-content/uploads/2016/05/
 > 
 > "My usual beef with reference architectures is that they launder the creators' assumptions into "best practices" without helping you put your own needs in context. Turns out there's a cheat code to get past this problem, and the team that built "Emblem Giving" found it:"
 >
-> https://twitter.com/forrestbrazeal/status/1593354888821592066
+https://twitter.com/forrestbrazeal/status/1593354888821592066
 
 > "So how do we architect mechanistic systems that fit elegantly into the organic substrate of our imperfect world?"
 
