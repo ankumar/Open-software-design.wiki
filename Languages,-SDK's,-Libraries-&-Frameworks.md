@@ -49,3 +49,10 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 5. Go:
 https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-environment/fulltext
 6. Rust:
+
+# Full Stack
+
+- JS + TS - https://www.prisma.io/stack 
+- JS + GO/Python
+- JS + Java/Python
+- Databases:
