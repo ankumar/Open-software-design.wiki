@@ -56,4 +56,3 @@ https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-env
 - GO - https://encore.dev/
 - Java/Python - 
 - GO/Python -
-- Databases - 
