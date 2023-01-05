@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/658791/175788707-28f7cbdd-ef9e-4977-b4ce-c05ad1173b7b.png)
 
+![image](https://user-images.githubusercontent.com/658791/210849457-c2d13ce0-f3c4-476d-81ea-0e5c372498ed.png)
+
 > Engineers, you owe it to yourselves to be thoughtful about the software you work on. Many of us have built bespoke platforms only to get burned out on the cost of maintaining and supporting them over the years, and there are other ways to learn about big systems that don’t require building everything from scratch. Bring your own creativity to the build vs buy discussion, and meaningfully engage with the question of where you want to focus your time and talents. You may find that you could have a more lucrative career if you become skilled at using and extending popular platforms, and there is no shortage of interesting work to be done in this space. Just don’t be the person who builds a [glass sword](https://twitter.com/austinspires/status/1420191300528316418?s=20). 
 >
 > https://skamille.medium.com/why-is-it-so-hard-to-decide-to-buy-d86fee98e88e
