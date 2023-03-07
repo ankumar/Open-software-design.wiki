@@ -50,6 +50,10 @@ Spring - https://spring.io/blog/2021/03/11/announcing-spring-native-beta
 https://cacm.acm.org/magazines/2022/5/260357-the-go-programming-language-and-environment/fulltext
 6. Rust:
 
+Tiobe index ratings are based on the number of skilled engineers world-wide, courses, and third-party vendors associated with each language. The ratings are calculated using popular search engines such as Google, Bing, and Yahoo.
+
+https://www.tiobe.com/tiobe-index/
+
 ## Backend
 
 - TS - https://www.prisma.io/stack 
