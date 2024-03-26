@@ -1,3 +1,7 @@
+![image](https://github.com/ankumar/Open-software-design/assets/658791/3d295659-c917-4654-8115-ff1ecb228d13)
+
+Source: https://venturebeat.com/ai/tech-giants-grapple-with-ballooning-software-supply-chain-risk-jfrog-report-reveals/
+
 - In defense of simple architectures: https://danluu.com/simple-architectures/
 
 > The Most Important Criteria for Choosing a Programming Language
