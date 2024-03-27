@@ -2,6 +2,8 @@
 
 Source: https://venturebeat.com/ai/tech-giants-grapple-with-ballooning-software-supply-chain-risk-jfrog-report-reveals/
 
+- Zig, Rust, and other languages: https://notes.eatonphil.com/2024-03-15-zig-rust-and-other-languages.html
+
 - In defense of simple architectures: https://danluu.com/simple-architectures/
 
 > The Most Important Criteria for Choosing a Programming Language
