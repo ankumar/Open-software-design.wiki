@@ -60,6 +60,10 @@ Tiobe index ratings are based on the number of skilled engineers world-wide, cou
 
 https://www.tiobe.com/tiobe-index/
 
+## Style Guides
+
+- GO - https://github.com/uber-go/guide/blob/master/style.md
+
 ## Backend
 
 - TS - https://www.prisma.io/stack 
